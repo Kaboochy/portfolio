@@ -22,7 +22,7 @@ window.GAMES = [
     status: "In development",
     tint: "rose",
     featured: true,
-    media: "",
+    media: "assets/forlorn-abomination.png",
     links: [],
     soon: ["Steam page coming soon"],
   },
