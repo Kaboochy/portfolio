@@ -60,6 +60,20 @@
     else if (L[key]) a.href = L[key];
   });
 
+  //data-copy-email: copies the address and says so
+  document.querySelectorAll("[data-copy-email]").forEach((btn) => {
+    btn.addEventListener("click", async () => {
+      try {
+        await navigator.clipboard.writeText(L.email);
+        btn.textContent = "Copied!";
+      } catch {
+        btn.textContent = "Couldn't copy";
+      }
+      setTimeout(() => { btn.textContent = "Copy email"; }, 1600);
+    });
+  });
+  document.querySelectorAll("[data-email-text]").forEach((el) => { el.textContent = L.email; });
+
   /* ================= GAME CARDS ================= */
   const placeholder = (label, cls = "") =>
     `<div class="ph ${cls}"><span>${label}</span></div>`;

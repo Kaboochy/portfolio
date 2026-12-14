@@ -766,6 +766,87 @@ html.pt-in::after{
 @media (max-width: 860px){
   .splitFlip{ grid-template-columns: 1fr; }
   .inspire{ grid-template-columns: 1fr; }
+  .skillGroups{ grid-template-columns: 1fr; }
+}
+
+/* ===== RESUME & CONTACT ===== */
+.pageHeadGold{ background: var(--gold); }
+.pageHead .btnRow{ margin-top: 26px; }
+
+.skillGroups{
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 26px;
+}
+.skillGroup{
+  border: 3px solid var(--ink);
+  background: var(--panel);
+  box-shadow: var(--shadow);
+  padding: 22px;
+}
+.skillGroup h3{
+  font-family: var(--font-pixel);
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 1.6;
+  margin: 0 0 18px;
+}
+
+.timeline{
+  display: flex;
+  flex-direction: column;
+  gap: 26px;
+  padding-left: 26px;
+  border-left: 3px solid var(--ink);
+  max-width: 860px;
+}
+.timelineItem{ position: relative; }
+.timelineDot{
+  position: absolute;
+  left: -36px;
+  top: 20px;
+  width: 14px;
+  height: 14px;
+  background: var(--gold-dark);
+  border: 2px solid var(--ink);
+}
+.card{
+  border: 3px solid var(--ink);
+  background: var(--panel);
+  padding: 18px 22px 20px;
+  box-shadow: var(--shadow);
+}
+.cardTop{ display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; align-items: baseline; }
+.cardTitle{ font-weight: 800; font-size: 17px; }
+.cardWhere{ font-weight: 600; font-size: 14px; margin-top: 2px; }
+.cardMeta{ color: var(--muted); font-size: 13px; font-weight: 700; }
+.card ul{ margin: 12px 0 0; padding-left: 18px; line-height: 1.7; font-size: 14px; }
+
+.contactCard{
+  border: 3px solid var(--ink);
+  background: var(--green);
+  box-shadow: var(--shadow-lg);
+  padding: 32px;
+  display: grid;
+  gap: 18px;
+  max-width: 760px;
+}
+.contactCard h3{
+  font-family: var(--font-pixel);
+  font-weight: 400;
+  font-size: clamp(13px, 2.4vw, 18px);
+  line-height: 1.6;
+  margin: 0;
+}
+.contactCard p{ margin: 0; font-size: 16px; line-height: 1.7; }
+.emailRow{ display: flex; gap: 12px; flex-wrap: wrap; align-items: center; }
+.emailText{
+  font-weight: 800;
+  font-size: 17px;
+  background: var(--panel);
+  border: 3px solid var(--ink);
+  padding: 10px 14px;
+  word-break: break-all;
 }
 
 /* ===== 404 ===== */
