@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>UTD Art Gallery · Kaboochy</title>
+  <meta name="description" content="UTD Art Gallery: Victor de Souza's CS capstone, a full-stack PHP and MariaDB art gallery with roles, admin tools, live search and Selenium tests.">
+  <meta property="og:title" content="UTD Art Gallery · Kaboochy">
+  <meta property="og:description" content="CS capstone case study: a full-stack art gallery built by a team of four.">
+  <link rel="icon" type="image/png" href="../assets/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+  <script>if (sessionStorage.getItem("pt")) document.documentElement.classList.add("pt-in");</script>
+  <script src="../js/data.js" defer></script>
+  <script src="../js/site.js" defer></script>
+</head>
+<body data-root="../" data-page="projects">
+  <header id="siteHeader"></header>
+
+  <main>
+    <section class="gameHero tint-blue">
+      <div class="wrap">
+        <a class="backLink" href="index.html">← Other projects</a>
+        <h1 class="gameHeroTitle">UTD Art Gallery</h1>
+        <p class="gameHeroHook">
+          My computer science capstone: a full-stack web gallery for browsing, searching and
+          managing hundreds of paintings, built by a team of four in one semester.
+        </p>
+        <dl class="factStrip">
+          <div><dt>Role</dt><dd>Developer</dd></div>
+          <div><dt>Team</dt><dd>Team of 4</dd></div>
+          <div><dt>Stack</dt><dd>PHP · MariaDB · JS</dd></div>
+          <div><dt>Year</dt><dd>2026</dd></div>
+          <div><dt>Status</dt><dd>Completed</dd></div>
+        </dl>
+        <div class="btnRow">
+          <a class="btn btnAccent" href="https://github.com/Kaboochy/ArtGallery" target="_blank" rel="noreferrer">GitHub repo ↗</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="trailer">
+      <div class="wrap">
+        <div class="ph"><span>SCREENSHOT<br>COMING SOON</span></div>
+      </div>
+    </section>
+
+    <!--overview-->
+    <section class="section">
+      <div class="wrap">
+        <div class="sectionHead"><h2 class="sectionTitle">The Project</h2></div>
+        <div class="prose">
+          <p>
+            The brief was to design, build, test and document a real web system for an art gallery.
+            Visitors browse, sort and search the collection. Registered users get a profile. Admins
+            add, edit and delete artworks and artists, upload images, manage users and pull in new
+            paintings from WikiArt.
+          </p>
+          <p>
+            It runs on Apache, PHP 8 and MariaDB, with a database of hundreds of paintings and their artists,
+            galleries, genres and reviews. We delivered it the way a real team would: a project plan,
+            a technical document with use cases and sequence diagrams, a video walkthrough, an automated
+            test suite, a poster and a final presentation.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!--my part, tech first-->
+    <section class="section sectionAlt">
+      <div class="wrap">
+        <div class="sectionHead"><h2 class="sectionTitle">What I Built</h2></div>
+        <p class="sectionLead">
+          I worked mostly on the front end: how the gallery looks, moves and feels to use. Plus
+          a few back-end features and fixes.
+        </p>
+        <div class="buildGrid buildGrid2">
+          <article class="buildCard">
+            <h3>Live Search</h3>
+            <p>
+              The search bar on the Artworks page suggests painting titles and artist names as you type.
+            </p>
+            <ul>
+              <li>Waits for a pause in typing so every keystroke doesn't hit the server</li>
+              <li>Ignores answers that arrive late, so old results never overwrite new ones</li>
+              <li>Full keyboard support for moving through the suggestions</li>
+              <li>Still works as a plain search when JavaScript is off</li>
+            </ul>
+            <div class="gameTags"><span>JavaScript</span><span>Fetch / JSON</span><span>Accessibility</span></div>
+          </article>
+
+          <article class="buildCard">
+            <h3>Motion &amp; Effects</h3>
+            <p>
+              Built on a teammate's salon-themed design, I added the gallery's motion: content that fades in,
+              slide-out panels, and a hover preview that follows your mouse and flips sides near the edge
+              of the window.
+            </p>
+            <ul>
+              <li>Fades the whole gallery at once instead of hundreds of separate animations</li>
+              <li>Turns itself off for people who ask their system for reduced motion</li>
+              <li>Kept working through later layout changes like the sort panel</li>
+            </ul>
+            <div class="gameTags"><span>jQuery</span><span>CSS</span><span>Performance</span></div>
+          </article>
+
+          <article class="buildCard">
+            <h3>Delete Artist</h3>
+            <p>
+              Admin-only, with a confirmation first. An artist who still has paintings in the
+              collection can't be deleted, so nothing is ever left pointing at a missing artist.
+            </p>
+            <div class="gameTags"><span>PHP</span><span>SQL</span><span>Data integrity</span></div>
+          </article>
+
+          <article class="buildCard">
+            <h3>Fixes &amp; Polish</h3>
+            <p>
+              Fixed logins by widening the password column so hashes stopped getting cut off, styled the
+              Edit Artwork and Edit Artist forms and the edit/delete buttons on each painting, and cleaned up
+              page titles, headings and leftover wording from the course labs.
+            </p>
+            <div class="gameTags"><span>Debugging</span><span>Forms</span><span>UI polish</span></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!--how it fits together-->
+    <section class="section">
+      <div class="wrap">
+        <div class="sectionHead"><h2 class="sectionTitle">How It Fits Together</h2></div>
+        <div class="arch" role="img" aria-label="Browser talks to Apache and PHP, which talk to the MariaDB art database">
+          <div class="archBox">
+            <strong>Browser</strong>
+            <span>HTML, CSS, Semantic UI</span>
+            <span>jQuery effects, live search</span>
+            <span>Form checks in JavaScript</span>
+          </div>
+          <div class="archArrow" aria-hidden="true">⇄</div>
+          <div class="archBox archMid">
+            <strong>Apache + PHP 8</strong>
+            <span>Pages, sessions and roles</span>
+            <span>Server-side validation</span>
+            <span>Prepared statements (PDO)</span>
+          </div>
+          <div class="archArrow" aria-hidden="true">⇄</div>
+          <div class="archBox">
+            <strong>MariaDB</strong>
+            <span>Paintings, Artists, Users</span>
+            <span>Galleries, Genres, Reviews</span>
+            <span>Orders and lookup tables</span>
+          </div>
+        </div>
+
+        <div class="buildGrid buildGrid2" style="margin-top:32px">
+          <article class="buildCard">
+            <h3>Three Roles</h3>
+            <p>Visitors browse, registered users have a profile, and only admins can change data.</p>
+          </article>
+          <article class="buildCard">
+            <h3>Checked Twice</h3>
+            <p>Every form is validated in the browser and again on the server.</p>
+          </article>
+          <article class="buildCard">
+            <h3>Safe Deletes</h3>
+            <p>Deleting a painting removes its genres, subjects, reviews and order lines in one transaction.</p>
+          </article>
+          <article class="buildCard">
+            <h3>Any Screen</h3>
+            <p>Responsive layouts for phone, tablet and desktop.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!--testing-->
+    <section class="section sectionAlt">
+      <div class="wrap">
+        <div class="sectionHead"><h2 class="sectionTitle">Testing</h2></div>
+        <div class="prose">
+          <p>
+            We tested with Selenium IDE: recorded browser tests that add, edit and delete artworks and
+            artists, and check that bad input gets caught. The final demo suite runs 17 tests from
+            start to finish.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap">
+        <div class="proud">
+          <p class="kicker">WHAT I TOOK AWAY</p>
+          <p>
+            Same lesson as making games: the details people feel are the ones they never notice. A search
+            that keeps up with your typing, an effect that respects how you've set up your computer, a delete
+            that can't break anything.
+          </p>
+          <p>
+            And working on a team of four means building on each other's work instead of around it.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section sectionAlt">
+      <div class="wrap">
+        <div class="sectionHead"><h2 class="sectionTitle">Screenshots</h2></div>
+        <div class="gallery">
+          <div class="ph"><span>SCREENSHOT<br>COMING SOON</span></div>
+          <div class="ph"><span>SCREENSHOT<br>COMING SOON</span></div>
+          <div class="ph"><span>POSTER<br>COMING SOON</span></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="siteFooter"></footer>
+</body>
+</html>

@@ -659,6 +659,39 @@ html.pt-in::after{
 .gameNav{ border-top: 3px solid var(--ink); background: var(--panel2); padding: 28px 0; }
 .gameNavInner{ display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
 
+/* ===== OTHER PROJECTS ===== */
+.pageHeadBlue{ background: var(--blue); }
+.gameGridBig[data-projects]{ grid-template-columns: repeat(auto-fill, minmax(340px, 1fr)); }
+
+/*three boxes with arrows between*/
+.arch{
+  display: grid;
+  grid-template-columns: 1fr auto 1fr auto 1fr;
+  align-items: stretch;
+  gap: 14px;
+}
+.archBox{
+  border: 3px solid var(--ink);
+  background: var(--panel);
+  box-shadow: var(--shadow);
+  padding: 18px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.archBox strong{ font-family: var(--font-pixel); font-weight: 400; font-size: 12px; line-height: 1.6; margin-bottom: 6px; }
+.archBox span{ font-size: 14px; line-height: 1.5; }
+.archMid{ background: var(--gold); }
+.archArrow{
+  align-self: center;
+  font-family: var(--font-pixel);
+  font-size: 20px;
+}
+@media (max-width: 860px){
+  .arch{ grid-template-columns: 1fr; }
+  .archArrow{ justify-self: center; transform: rotate(90deg); }
+}
+
 /* ===== 404 ===== */
 .lost{
   min-height: 60vh;

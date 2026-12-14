@@ -75,3 +75,16 @@ window.GAMES = [
     soon: [],
   },
 ];
+
+//other projects: same card shape as games, page lives in projects/
+window.PROJECTS = [
+  {
+    slug: "art-gallery",
+    title: "UTD Art Gallery",
+    hook: "My CS capstone: a full-stack art gallery with accounts, admin tools, live search and automated tests.",
+    kicker: "PHP · MariaDB · JavaScript · 2026",
+    tags: ["CS capstone", "Team of 4", "Full-stack web"],
+    tint: "blue",
+    media: "",
+  },
+];

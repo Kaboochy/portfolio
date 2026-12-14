@@ -101,6 +101,22 @@
                    (el.hasAttribute("data-itch") ? itchCard() : "");
   });
 
+  //data-projects: every entry in PROJECTS
+  document.querySelectorAll("[data-projects]").forEach((el) => {
+    el.innerHTML = (window.PROJECTS || []).map((p) => `
+      <a class="gameCard gameCardBig tint-${p.tint}" href="${ROOT}projects/${p.slug}.html">
+        ${p.media ? `<img class="media" src="${ROOT}${p.media}" alt="${p.title} screenshot" loading="lazy">`
+                  : placeholder("SCREENSHOT<br>COMING SOON")}
+        <div class="gameCardBody">
+          <div class="gameKicker">${p.kicker}</div>
+          <h3 class="gameTitle">${p.title}</h3>
+          <p class="gameHook">${p.hook}</p>
+          <div class="gameTags">${p.tags.map((t) => `<span>${t}</span>`).join("")}</div>
+          <span class="gameGo">Read the case study →</span>
+        </div>
+      </a>`).join("");
+  });
+
   /* ================= GAME PAGE: HEADER + PREV/NEXT ================= */
   const GAMES = window.GAMES || [];
   const findGame = (slug) => GAMES.find((g) => g.slug === slug);
