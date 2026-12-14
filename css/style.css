@@ -822,35 +822,6 @@ html.pt-in::after{
   margin: 0 0 18px;
 }
 
-.timeline{
-  display: flex;
-  flex-direction: column;
-  gap: 26px;
-  padding-left: 26px;
-  border-left: 3px solid var(--ink);
-  max-width: 860px;
-}
-.timelineItem{ position: relative; }
-.timelineDot{
-  position: absolute;
-  left: -36px;
-  top: 20px;
-  width: 14px;
-  height: 14px;
-  background: var(--gold-dark);
-  border: 2px solid var(--ink);
-}
-.card{
-  border: 3px solid var(--ink);
-  background: var(--panel);
-  padding: 18px 22px 20px;
-  box-shadow: var(--shadow);
-}
-.cardTop{ display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; align-items: baseline; }
-.cardTitle{ font-weight: 800; font-size: 17px; }
-.cardWhere{ font-weight: 600; font-size: 14px; margin-top: 2px; }
-.cardMeta{ color: var(--muted); font-size: 13px; font-weight: 700; }
-.card ul{ margin: 12px 0 0; padding-left: 18px; line-height: 1.7; font-size: 14px; }
 
 .contactCard{
   border: 3px solid var(--ink);
