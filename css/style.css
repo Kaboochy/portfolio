@@ -766,7 +766,6 @@ html.pt-in::after{
 @media (max-width: 860px){
   .splitFlip{ grid-template-columns: 1fr; }
   .inspire{ grid-template-columns: 1fr; }
-  .skillGroups{ grid-template-columns: 1fr; }
 }
 
 /* ===== RESUME & CONTACT ===== */
@@ -840,6 +839,9 @@ html.pt-in::after{
 }
 .contactCard p{ margin: 0; font-size: 16px; line-height: 1.7; }
 .emailRow{ display: flex; gap: 12px; flex-wrap: wrap; align-items: center; }
+@media (max-width: 860px){
+  .skillGroups{ grid-template-columns: 1fr; }
+}
 .emailText{
   font-weight: 800;
   font-size: 17px;

@@ -248,8 +248,16 @@
     g.fillStyle = ink;
     if (!cover) g.fillRect(0, 0, c.width, c.height);
     const start = performance.now();
-    let drawn = 0;
+    let drawn = 0, finished = false;
+    const finish = () => {
+      if (finished) return;
+      finished = true;
+      done && done(c);
+    };
+    //frames can stall (hidden tab, power saving), so a timer always finishes it
+    const safety = setTimeout(finish, WIPE_MS + 250);
     (function step(now) {
+      if (finished) return;
       const p = Math.min(1, (now - start) / WIPE_MS);
       const target = Math.floor(p * cells.length);
       for (; drawn < target; drawn++) {
@@ -258,7 +266,7 @@
         else g.clearRect(x, y, 1, 1);
       }
       if (p < 1) requestAnimationFrame(step);
-      else done && done(c);
+      else { clearTimeout(safety); finish(); }
     })(start);
     return c;
   }
