@@ -1,191 +1,110 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Kaboochy — Game Developer Portfolio</title>
-  <meta name="description" content="Victor de Souza (Kaboochy) — Game Developer portfolio: Unity, Unreal Engine, and XNA projects." />
-
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-
-  <link rel="stylesheet" href="style.css" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kaboochy · Victor de Souza · Game Developer</title>
+  <meta name="description" content="Victor de Souza (Kaboochy): game developer, musician and poet. Lead developer at Studio Resolve, making games, music and poetry with heart.">
+  <meta property="og:title" content="Kaboochy · Victor de Souza · Game Developer">
+  <meta property="og:description" content="Game developer, musician and poet. Lead developer at Studio Resolve.">
+  <meta property="og:type" content="website">
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script>if (sessionStorage.getItem("pt")) document.documentElement.classList.add("pt-in");</script>
+  <script src="js/data.js" defer></script>
+  <script src="js/site.js" defer></script>
 </head>
-
-<body>
-  <!-- Cursor-following mascot (fixed overlay, whole page) -->
-  <div id="dino" class="dino" aria-hidden="true"></div>
-
-  <!-- Header / Nav -->
-  <header class="topbar">
-    <div class="brand">
-      <div class="dot"></div>
-      <div>
-        <div class="name">KABOOCHY</div>
-        <div class="tag">Game Developer</div>
-      </div>
-    </div>
-
-    <nav class="nav">
-      <a class="navlink" href="#about">About</a>
-      <a class="navlink" href="#skills">Skills</a>
-      <a class="navlink" href="#experience">Experience</a>
-      <a class="navlink" href="#projects">Projects</a>
-      <a class="navlink" href="#contact">Contact</a>
-      <a class="btn btnAccent" href="https://drive.google.com/file/d/1ouCgUyzfoaYfM0Jdg_gNesFHnkVOb_KZ/view?usp=sharing" target="_blank" rel="noreferrer">Resume</a>
-    </nav>
-  </header>
+<body data-root="" data-page="home">
+  <header id="siteHeader"></header>
 
   <main>
-    <!-- HERO -->
+    <!--hero-->
     <section class="hero">
+      <div class="heroPixels" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span></div>
       <div class="heroInner">
         <p class="eyebrow">Hi, I'm Victor</p>
         <p class="eyebrowSub">also known as</p>
         <h1 class="heroTitle">KABOOCHY</h1>
+        <ul class="heroRoles">
+          <li>Game Developer</li>
+          <li>Musician</li>
+          <li>Poet</li>
+        </ul>
         <p class="heroSubtitle">
-          Game Developer crafting responsive, story-driven, and polished play experiences
-          with Unity, Unreal Engine, and XNA.
+          Lead developer at Studio Resolve. I build games that feel great in your hands
+          and tell stories that stay with you after you put the controller down.
         </p>
-        <div class="heroActions">
-          <a class="btn btnAccent btnBig" href="#projects">View Projects</a>
-          <a class="btn btnGhost btnBig" href="#contact">Get in Touch</a>
+        <div class="btnRow" style="justify-content:center">
+          <a class="btn btnAccent btnBig" href="games/index.html">See my games</a>
+          <a class="btn btnGhost btnBig" href="about/index.html">Who I am</a>
         </div>
         <div class="heroLinks">
-          <a href="https://github.com/Kaboochy" target="_blank" rel="noreferrer">GitHub</a>
-          <span>·</span>
-          <a href="https://www.linkedin.com/in/kaboochy" target="_blank" rel="noreferrer">LinkedIn</a>
-          <span>·</span>
-          <a href="https://kaboochy.itch.io/" target="_blank" rel="noreferrer">itch.io</a>
+          <a data-link="github" target="_blank" rel="noreferrer">GitHub</a><span>·</span>
+          <a data-link="linkedin" target="_blank" rel="noreferrer">LinkedIn</a><span>·</span>
+          <a data-link="itch" target="_blank" rel="noreferrer">itch.io</a>
         </div>
       </div>
     </section>
 
-    <!-- ABOUT -->
-    <section id="about" class="section">
-      <h2 class="sectionTitle">About Me</h2>
-      <div class="aboutGrid">
-        <p class="aboutText">
-          Hi! I'm <b>Kaboochy</b>, a game developer who loves building games that feel responsive,
-          enjoyable, and user-friendly. I'm always on the lookout for <b>internships</b> in
-          gameplay, tools, or general engineering as I continue to work on my own projects and games.
-        </p>
-      </div>
-    </section>
-
-    <!-- SKILLS -->
-    <section id="skills" class="section">
-      <h2 class="sectionTitle">Skills</h2>
-      <ul class="chips chipsLarge">
-        <li>Unity / C#</li>
-        <li>Unreal Engine / Blueprints</li>
-        <li>Story Telling</li>
-        <li>Physics + Movement</li>
-        <li>Animation Systems</li>
-        <li>Blender / Maya</li>
-        <li>Git / GitHub</li>
-        <li>UI / UX</li>
-      </ul>
-    </section>
-
-    <!-- EXPERIENCE -->
-    <section id="experience" class="section">
-      <h2 class="sectionTitle">Experience</h2>
-      <div class="timeline">
-        <div class="timelineItem">
-          <div class="timelineDot"></div>
-          <div class="card">
-            <div class="cardTitle">Creative Director</div>
-            <div class="cardMeta">2022 – 2023</div>
-            <ul>
-              <li>Modeled 3D assets in Blender</li>
-              <li>Designed many levels and the core gameplay loop</li>
-              <li>Wrote an elaborate and cohesive narrative</li>
-              <li>Organized documentation and reviewed agile sprints</li>
-              <li>Collaborated using Git branches + pull requests</li>
-              <li>Shipped a playable demo and gathered feedback for iteration</li>
-            </ul>
-          </div>
-        </div>
-
-        <div class="timelineItem">
-          <div class="timelineDot"></div>
-          <div class="card cardPlaceholder">
-            <div class="cardTitle">Role / Organization</div>
-            <div class="cardMeta">Dates</div>
-            <ul>
-              <li>Add details about this experience here.</li>
-              <li>What you did, tools used, and outcomes.</li>
-            </ul>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- PROJECTS -->
-    <section id="projects" class="section">
-      <h2 class="sectionTitle">Projects</h2>
-      <div class="projectsGrid" id="projectsGrid"></div>
-    </section>
-
-    <!-- CONTACT -->
-    <section id="contact" class="section">
-      <h2 class="sectionTitle">Contact</h2>
-      <p class="aboutText">
-        Interested in working together, or just want to say hi? Reach out — I'd love to hear from you.
+    <!--mission-->
+    <section class="manifesto">
+      <p class="manifestoQuote">"True love comes from learning."</p>
+      <p class="manifestoText">
+        I want to change the world with love through art. I make games, music and poetry
+        that give people a chance to discover something about themselves and the world around them.
       </p>
-      <div class="contactActions">
-        <a class="btn btnAccent btnBig" href="mailto:victorbdesouza@outlook.com">Email Me</a>
-        <a class="btn btnGhost btnBig" href="https://www.linkedin.com/in/kaboochy" target="_blank" rel="noreferrer">LinkedIn</a>
-        <a class="btn btnGhost btnBig" href="https://github.com/Kaboochy" target="_blank" rel="noreferrer">GitHub</a>
-        <a class="btn btnGhost btnBig" href="https://kaboochy.itch.io/" target="_blank" rel="noreferrer">itch.io</a>
+    </section>
+
+    <!--featured games-->
+    <section class="section">
+      <div class="wrap">
+        <div class="sectionHead">
+          <h2 class="sectionTitle">Featured Games</h2>
+          <a class="btn btnGhost" href="games/index.html">All games →</a>
+        </div>
+        <div class="gameGrid gameGridBig" data-games="featured"></div>
+        <div class="gameGrid" data-games="rest" data-itch></div>
+      </div>
+    </section>
+
+    <!--about teaser-->
+    <section class="section sectionAlt">
+      <div class="wrap split">
+        <div class="ph phTall"><span>PHOTO<br>COMING SOON</span></div>
+        <div class="splitText">
+          <h2 class="sectionTitle" style="margin-bottom:22px">Off the Screen</h2>
+          <p>
+            When I'm not making games, I'm playing guitar with my band, learning drums,
+            writing poetry, skating, or halfway up a wall somewhere. I've been skating since 2018
+            and climbing since 2024.
+          </p>
+          <p>
+            To me they're all the same thing: ways to say what words alone can't. That's
+            what I bring to every game I make.
+          </p>
+          <a class="btn btnGold" href="about/index.html">More about me →</a>
+        </div>
+      </div>
+    </section>
+
+    <!--contact strip-->
+    <section class="cta">
+      <div class="wrap ctaInner">
+        <div>
+          <h2>Let's make something.</h2>
+          <p>I'm open to game dev roles, collaborations, and good conversations.</p>
+        </div>
+        <div class="btnRow">
+          <a class="btn btnAccent btnBig" href="contact/index.html">Resume &amp; Contact</a>
+          <a class="btn btnBig" data-link="email">Email me</a>
+        </div>
       </div>
     </section>
   </main>
 
-  <footer class="footer">
-    <p>&copy; <span id="year"></span> Victor de Souza — Kaboochy</p>
-  </footer>
-
-  <!-- Project Modal -->
-  <div class="modalBackdrop" id="modalBackdrop" aria-hidden="true">
-    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
-      <div class="modalTop">
-        <div>
-          <h2 id="modalTitle">Project Title</h2>
-          <p id="modalSubtitle" class="muted">Short one-liner</p>
-        </div>
-        <button class="btnSmall" id="btnCloseModal" aria-label="Close project popup">✕</button>
-      </div>
-
-      <div class="modalBody">
-        <div class="modalGrid">
-          <div>
-            <h3>What it is</h3>
-            <p id="modalDescription"></p>
-
-            <h3>What I did</h3>
-            <ul id="modalBullets"></ul>
-
-            <h3>Tech</h3>
-            <ul class="chips" id="modalTech"></ul>
-          </div>
-
-          <div class="mediaBox">
-            <div class="mediaInner" id="modalMedia">
-              <div class="mediaPlaceholder">
-                Add a screenshot or GIF here later.
-              </div>
-            </div>
-
-            <div class="linksRow" id="modalLinks"></div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <script src="game.js"></script>
+  <footer id="siteFooter"></footer>
 </body>
 </html>

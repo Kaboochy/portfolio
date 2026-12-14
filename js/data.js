@@ -1,0 +1,65 @@
+//everything the pages share: links and the games list
+
+window.LINKS = {
+  github:   "https://github.com/Kaboochy",
+  linkedin: "https://www.linkedin.com/in/kaboochy",
+  itch:     "https://kaboochy.itch.io/",
+  email:    "victorbdesouza@outlook.com",
+  resume:   "https://drive.google.com/file/d/1ouCgUyzfoaYfM0Jdg_gNesFHnkVOb_KZ/view?usp=sharing",
+};
+
+//media: path from the site root, or empty for a placeholder
+window.GAMES = [
+  {
+    slug: "forlorn",
+    title: "Forlorn",
+    hook: "A 2D soulslike metroidvania. Read every enemy, time every roll, and learn each boss until you beat it.",
+    role: "Lead Developer",
+    team: "Studio Resolve",
+    engine: "Unity / C#",
+    year: "2025 – now",
+    status: "In development",
+    tint: "rose",
+    featured: true,
+    media: "",
+  },
+  {
+    slug: "project-kaos",
+    title: "Project Kaos",
+    hook: "A 3D action RPG built entirely in-house by a student team, from the story to the models to the motion capture.",
+    role: "Creative Director",
+    team: "Team of 10–20",
+    engine: "Unreal Engine",
+    year: "2022 – 2023",
+    status: "Competition project",
+    tint: "blue",
+    featured: true,
+    media: "assets/projectKaosScreenshot.png",
+  },
+  {
+    slug: "zenog",
+    title: "Zenog",
+    hook: "A 2D action game written from scratch in XNA. No engine, just C# and a story I couldn't stop thinking about.",
+    role: "Creator",
+    team: "Almost solo",
+    engine: "XNA / C#",
+    year: "2022",
+    status: "Being rebuilt in Unity",
+    tint: "green",
+    featured: false,
+    media: "",
+  },
+  {
+    slug: "figure-8",
+    title: "Figure 8",
+    hook: "The final game from a semester of shipping a new GameMaker prototype every week.",
+    role: "Solo Developer",
+    team: "Solo",
+    engine: "GameMaker",
+    year: "2026",
+    status: "Playable on itch.io",
+    tint: "gold",
+    featured: false,
+    media: "",
+  },
+];
