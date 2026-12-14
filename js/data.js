@@ -38,7 +38,7 @@ window.GAMES = [
     tint: "blue",
     featured: true,
     media: "assets/projectKaosScreenshot.png",
-    links: [{ label: "Project site", href: "https://sites.google.com/k12.friscoisd.org/projectkaos/home" }],
+    links: [{ label: "Project site", href: "https://sites.google.com/view/projectkaos/home" }],
     soon: [],
   },
   {
@@ -52,7 +52,7 @@ window.GAMES = [
     status: "Being rebuilt in Unity",
     tint: "green",
     featured: false,
-    media: "",
+    media: "assets/zenog-run.jpg",
     links: [
       { label: "Trailer", href: "https://www.youtube.com/watch?v=onYZIVCZa5M" },
       { label: "GitHub repo", href: "https://github.com/Kaboochy/SchoolZenog" },
@@ -70,7 +70,8 @@ window.GAMES = [
     status: "Playable on itch.io",
     tint: "gold",
     featured: false,
-    media: "",
+    media: "assets/figure8-climb.png",
+    pixelArt: true, //small screenshot, scale with crisp pixels
     links: [{ label: "itch.io", href: "https://kaboochy.itch.io/" }],
     soon: [],
   },
@@ -81,7 +82,7 @@ window.PROJECTS = [
   {
     slug: "art-gallery",
     title: "UTD Art Gallery",
-    hook: "My CS capstone: a full-stack art gallery with accounts, admin tools, live search and automated tests.",
+    hook: "My CS capstone: a full-stack art gallery with accounts, admin tools, live search, and automated tests.",
     kicker: "PHP · MariaDB · JavaScript · 2026",
     tags: ["CS capstone", "Team of 4", "Full-stack web"],
     tint: "blue",

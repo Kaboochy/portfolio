@@ -80,7 +80,7 @@
 
   function gameCard(g, big) {
     const art = g.media
-      ? `<img class="media" src="${ROOT}${g.media}" alt="${g.title} screenshot" loading="lazy">`
+      ? `<img class="media${g.pixelArt ? " pixelArt" : ""}" src="${ROOT}${g.media}" alt="${g.title} screenshot" loading="lazy">`
       : placeholder("SCREENSHOT<br>COMING SOON");
     return `
       <a class="gameCard ${big ? "gameCardBig" : ""} tint-${g.tint}" href="${ROOT}games/${g.slug}.html">
@@ -97,11 +97,11 @@
 
   const itchCard = () => `
     <a class="gameCard itchCard" href="${L.itch}" target="_blank" rel="noreferrer">
-      <div class="itchArt" aria-hidden="true">${"<i></i>".repeat(10)}</div>
+      <img class="media itchShot" src="${ROOT}assets/itch-games.png" alt="My itch.io page: Figure 8, Igloo Builder, Vee the Dino, Blue Car and Whisker &amp; Wands Cafe" loading="lazy">
       <div class="gameCardBody">
         <div class="gameKicker">GameMaker · Unity · Prototypes</div>
         <h3 class="gameTitle">See more on itch.io</h3>
-        <p class="gameHook">Blue Car, Whiskey &amp; Wands Cafe, Igloo Builder, Vee the Dino, Chimitan's Adventure and more. Most of them play right in your browser.</p>
+        <p class="gameHook">Blue Car, Whisker &amp; Wands Cafe, Igloo Builder, Vee the Dino, Chimitan's Adventure, and more. Most of them play right in your browser.</p>
         <span class="gameGo">Open my itch.io page ↗</span>
       </div>
     </a>`;

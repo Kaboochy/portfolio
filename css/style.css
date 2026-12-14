@@ -436,6 +436,7 @@ html.pt-in::after{
 .tint-rose  .gameCardBody{ background: var(--rose); }
 
 /*the "see more on itch" card*/
+.gameCard .itchShot{ object-fit: cover; object-position: top; background: #000; }
 .itchCard .gameCardBody{ background: var(--ink); color: var(--bg); }
 .itchCard .gameKicker{ color: var(--gold); }
 .itchCard .gameTags span{ background: var(--ink); border-color: var(--bg); color: var(--bg); }
@@ -566,6 +567,8 @@ html.pt-in::after{
 .btnSoon:hover, .btnSoon:active{ transform: none; box-shadow: none; }
 
 .trailer{ padding: 44px 0 0; }
+.pixelArt{ image-rendering: pixelated; }
+.heroShot{ max-width: 760px; margin: 0 auto; }
 .trailer iframe{ width: 100%; aspect-ratio: 16 / 9; border: 3px solid var(--ink); display: block; }
 
 /*what i built: one card per system*/
@@ -656,6 +659,22 @@ html.pt-in::after{
   gap: 18px;
 }
 
+.gallery2{ grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 26px; }
+/*real screenshots: whole image inside a dark 16:9 frame*/
+.shot{ margin: 0; }
+.shot a{ display: block; }
+.shot img{
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: contain;
+  background: #0d0c0b;
+  border: 3px solid var(--ink);
+  box-shadow: var(--shadow);
+  transition: transform .1s ease, box-shadow .1s ease;
+}
+.shot a:hover img{ transform: translate(-2px, -2px); box-shadow: 6px 6px 0 var(--ink); }
+.shot figcaption{ font-size: 13px; color: var(--muted); margin-top: 10px; line-height: 1.5; }
+
 .gameNav{ border-top: 3px solid var(--ink); background: var(--panel2); padding: 28px 0; }
 .gameNavInner{ display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
 
@@ -722,6 +741,8 @@ html.pt-in::after{
 /* ===== ABOUT ===== */
 .pageHeadRose{ background: var(--rose); }
 .pageHead .split{ align-items: center; }
+.photoNatural{ box-shadow: 6px 6px 0 var(--ink); }
+.photoTall{ aspect-ratio: 4 / 5; object-fit: cover; box-shadow: 6px 6px 0 var(--ink); }
 .splitFlip{ grid-template-columns: 1fr minmax(220px, 360px); }
 
 .poem{
@@ -731,12 +752,23 @@ html.pt-in::after{
   box-shadow: 6px 6px 0 var(--rose-dark);
   padding: 30px 30px 24px;
 }
+.poemTitle{
+  font-family: var(--font-pixel);
+  font-weight: 400;
+  font-size: 13px;
+  line-height: 1.6;
+  margin: 0 0 18px;
+}
 .poemText{
-  font-size: 18px;
-  line-height: 1.9;
+  font-size: 17px;
+  line-height: 1.85;
   font-style: italic;
   margin: 0 0 18px;
 }
+.recKicker{ font-family: var(--font-pixel); font-size: 10px; color: var(--rose-dark); margin: 0 0 14px; }
+.rec .poemTitle{ font-size: 15px; margin-bottom: 8px; }
+.recBook{ font-size: 18px; margin: 0 0 14px; }
+.recText{ font-size: 15px; line-height: 1.7; margin: 0 0 20px; }
 .poem footer{
   font-family: var(--font-pixel);
   font-size: 10px;
@@ -744,7 +776,6 @@ html.pt-in::after{
 }
 .poem footer::before{ content: "— "; }
 
-.gallery4{ grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); }
 
 .inspire{
   display: grid;
