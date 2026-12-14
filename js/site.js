@@ -101,6 +101,45 @@
                    (el.hasAttribute("data-itch") ? itchCard() : "");
   });
 
+  /* ================= GAME PAGE: HEADER + PREV/NEXT ================= */
+  const GAMES = window.GAMES || [];
+  const findGame = (slug) => GAMES.find((g) => g.slug === slug);
+
+  document.querySelectorAll("[data-game-hero]").forEach((el) => {
+    const g = findGame(el.dataset.gameHero);
+    if (!g) return;
+    const facts = [["Role", g.role], ["Team", g.team], ["Engine", g.engine], ["Year", g.year], ["Status", g.status]];
+    const links = (g.links || []).map((l) =>
+      `<a class="btn btnAccent" href="${l.href}" target="_blank" rel="noreferrer">${l.label} ↗</a>`);
+    const soon = (g.soon || []).map((s) => `<span class="btn btnSoon" aria-disabled="true">${s}</span>`);
+    el.className = `gameHero tint-${g.tint}`;
+    el.innerHTML = `
+      <div class="wrap">
+        <a class="backLink" href="${ROOT}games/index.html">← All games</a>
+        <h1 class="gameHeroTitle">${g.title}</h1>
+        <p class="gameHeroHook">${g.hook}</p>
+        <dl class="factStrip">
+          ${facts.map(([k, v]) => `<div><dt>${k}</dt><dd>${v}</dd></div>`).join("")}
+        </dl>
+        ${links.length || soon.length ? `<div class="btnRow">${links.join("")}${soon.join("")}</div>` : ""}
+      </div>`;
+    document.title = `${g.title} · Kaboochy`;
+  });
+
+  document.querySelectorAll("[data-game-nav]").forEach((el) => {
+    const i = GAMES.findIndex((g) => g.slug === el.dataset.gameNav);
+    if (i < 0) return;
+    const prev = GAMES[(i - 1 + GAMES.length) % GAMES.length];
+    const next = GAMES[(i + 1) % GAMES.length];
+    el.className = "gameNav";
+    el.innerHTML = `
+      <div class="wrap gameNavInner">
+        <a class="btn btnGhost" href="${ROOT}games/${prev.slug}.html">← ${prev.title}</a>
+        <a class="btn btnGhost" href="${ROOT}games/index.html">All games</a>
+        <a class="btn btnGhost" href="${ROOT}games/${next.slug}.html">${next.title} →</a>
+      </div>`;
+  });
+
   /* ================= SOUND (8-bit blips, off by default) ================= */
   let sfxOn = localStorage.getItem("sfx") === "on";
   let audio = null;

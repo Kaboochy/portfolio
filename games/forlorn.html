@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Forlorn · Kaboochy</title>
+  <meta name="description" content="Forlorn: a 2D soulslike metroidvania from Studio Resolve. Victor de Souza (Kaboochy) is the lead developer and writes all of its code.">
+  <meta property="og:title" content="Forlorn · Kaboochy">
+  <meta property="og:description" content="A 2D soulslike metroidvania. Lead developer: Victor de Souza.">
+  <link rel="icon" type="image/png" href="../assets/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+  <script>if (sessionStorage.getItem("pt")) document.documentElement.classList.add("pt-in");</script>
+  <script src="../js/data.js" defer></script>
+  <script src="../js/site.js" defer></script>
+</head>
+<body data-root="../" data-page="games">
+  <header id="siteHeader"></header>
+
+  <main>
+    <!--title, facts and links come from js/data.js-->
+    <section data-game-hero="forlorn"></section>
+
+    <!--trailer: swap the placeholder for <iframe src="https://www.youtube.com/embed/ID" allowfullscreen></iframe>-->
+    <section class="trailer">
+      <div class="wrap">
+        <div class="ph"><span>TRAILER<br>COMING SOON</span></div>
+      </div>
+    </section>
+
+    <!--tech first-->
+    <section class="section">
+      <div class="wrap">
+        <div class="sectionHead"><h2 class="sectionTitle">What I Built</h2></div>
+        <p class="sectionLead">
+          I'm the only programmer on Forlorn, so every system in the game is mine. These are
+          the ones that matter most to how it plays.
+        </p>
+        <div class="buildGrid">
+          <article class="buildCard">
+            <h3>Player Combat &amp; Movement</h3>
+            <p>
+              The whole game lives or dies on how the player feels, so I built it piece by piece
+              and tuned it until it felt right in your hands.
+            </p>
+            <ul>
+              <li>Roll with invincibility frames that slips through enemies</li>
+              <li>Attack combos timed in code, frame by frame, against the art</li>
+              <li>Dash, wall cling and wall jump, and a down-air pogo</li>
+              <li>Weighty, precise jumping: instant on press, never floaty on the way down</li>
+            </ul>
+            <div class="gameTags"><span>C#</span><span>State machines</span><span>Animation timing</span></div>
+          </article>
+
+          <article class="buildCard">
+            <h3>Momentum System</h3>
+            <p>
+              Perfectly timed bunny hops and dash carry build speed, and your hits grow up to
+              twice as strong the faster you're going. Walls, hits or running into an enemy cut it off.
+              Speed lines only show near the cap, so you've earned them when you see them.
+            </p>
+            <div class="gameTags"><span>Physics</span><span>Game feel</span><span>Risk vs reward</span></div>
+          </article>
+
+          <article class="buildCard">
+            <h3>Enemy AI, Each One Unique</h3>
+            <p>More than 20 enemy types, and every one has to be learned on its own terms:</p>
+            <ul>
+              <li>Sword skeletons that space like fighting game players and read your attacks</li>
+              <li>Axe skeletons that time a long swing off how fast you're closing in</li>
+              <li>A trident demon that winds up and charges straight through you</li>
+              <li>A maul demon whose slams leave burning fire pools</li>
+              <li>A metal-helmed ghoul that dives in, then headbutts when you get close</li>
+            </ul>
+            <div class="gameTags"><span>AI</span><span>Hitboxes</span><span>Super armor</span></div>
+          </article>
+
+          <article class="buildCard">
+            <h3>Boss Fights</h3>
+            <p>
+              The Abomination of Man wakes up from a pile of bones and fights you on every side:
+              a punch in front, a backhand behind, and a slam that rains skulls from the ceiling with
+              shadows on the floor to warn you. Hit him hard enough and he staggers open. The killing
+              blow drops into slow motion.
+            </p>
+            <div class="gameTags"><span>Phases</span><span>Telegraphs</span><span>Boss UI</span></div>
+          </article>
+
+          <article class="buildCard">
+            <h3>Hit Feel &amp; Atmosphere</h3>
+            <p>
+              Hit-stop on every hit, camera shake on the big ones, damage numbers, dust and landing
+              squash. Then a full visual pass: pixel-perfect scaling, moody lighting, colour grading,
+              ground shadows and parallax foregrounds so characters sit in the world instead of on top of it.
+            </p>
+            <div class="gameTags"><span>VFX</span><span>Lighting</span><span>Post-processing</span></div>
+          </article>
+
+          <article class="buildCard">
+            <h3>Progression &amp; Saves</h3>
+            <p>
+              A skill tree, chests, and rings and necklaces you equip across three slots, all
+              kept in a save system that remembers your inventory, your gear and which bosses you've beaten.
+            </p>
+            <div class="gameTags"><span>Save system</span><span>Inventory</span><span>Skill tree</span></div>
+          </article>
+
+          <article class="buildCard buildWide">
+            <h3>UI, Accessibility &amp; Tools</h3>
+            <ul>
+              <li>Hooked our UI designer's menus and HUD up in code, so design work never collides with mine</li>
+              <li>Colour-blind modes, a monochrome mode, damage-number and resolution options</li>
+              <li>Unity editor tools that turn the artist's Aseprite files into animators and enemies automatically</li>
+              <li>An in-game dev console for spawning and testing</li>
+            </ul>
+            <div class="gameTags"><span>Unity editor</span><span>Accessibility</span><span>Pipelines</span></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!--design and story-->
+    <section class="section sectionAlt">
+      <div class="wrap">
+        <div class="sectionHead"><h2 class="sectionTitle">Design &amp; Story</h2></div>
+        <div class="prose">
+          <p>
+            Forlorn is a 2D metroidvania with soulslike combat. You can't button-mash your way
+            through it. You read each enemy, roll through their attacks, and punish the opening.
+            Learning a boss until you finally beat it is a huge part of the fun.
+          </p>
+          <p>
+            Around that combat is a world to explore and a story to unravel, full of characters
+            you'll come to love. The story and art come from Jacob, who heads Studio Resolve. My
+            job is to make every moment of it feel right in your hands.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!--proudest of-->
+    <section class="section">
+      <div class="wrap">
+        <div class="proud">
+          <p class="kicker">WHAT I'M PROUDEST OF</p>
+          <p>
+            The game feel. The player's combat and movement, and every enemy feeling different to
+            fight. When you learn an enemy in Forlorn, you've learned something about that enemy,
+            not just the game.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!--team-->
+    <section class="section sectionAlt">
+      <div class="wrap">
+        <div class="sectionHead"><h2 class="sectionTitle">The Team</h2></div>
+        <div class="credits">
+          <div class="credit me"><strong>Victor (me)</strong><span>Lead developer. All of the game's code.</span></div>
+          <div class="credit"><strong>Jacob</strong><span>Head of Studio Resolve. Art and story.</span></div>
+          <div class="credit"><strong>Luke</strong><span>UI design: menus and HUD.</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!--screenshots-->
+    <section class="section">
+      <div class="wrap">
+        <div class="sectionHead"><h2 class="sectionTitle">Screenshots</h2></div>
+        <div class="gallery">
+          <div class="ph"><span>SCREENSHOT<br>COMING SOON</span></div>
+          <div class="ph"><span>SCREENSHOT<br>COMING SOON</span></div>
+          <div class="ph"><span>SCREENSHOT<br>COMING SOON</span></div>
+        </div>
+      </div>
+    </section>
+
+    <nav data-game-nav="forlorn" aria-label="Other games"></nav>
+  </main>
+
+  <footer id="siteFooter"></footer>
+</body>
+</html>

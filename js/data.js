@@ -9,6 +9,7 @@ window.LINKS = {
 };
 
 //media: path from the site root, or empty for a placeholder
+//links: real links; soon: greyed-out "coming soon" labels
 window.GAMES = [
   {
     slug: "forlorn",
@@ -22,6 +23,8 @@ window.GAMES = [
     tint: "rose",
     featured: true,
     media: "",
+    links: [],
+    soon: ["Steam page coming soon"],
   },
   {
     slug: "project-kaos",
@@ -35,6 +38,8 @@ window.GAMES = [
     tint: "blue",
     featured: true,
     media: "assets/projectKaosScreenshot.png",
+    links: [{ label: "Project site", href: "https://sites.google.com/k12.friscoisd.org/projectkaos/home" }],
+    soon: [],
   },
   {
     slug: "zenog",
@@ -48,6 +53,11 @@ window.GAMES = [
     tint: "green",
     featured: false,
     media: "",
+    links: [
+      { label: "Gameplay video", href: "https://www.youtube.com/watch?v=onYZIVCZa5M" },
+      { label: "GitHub repo", href: "https://github.com/Kaboochy/SchoolZenog" },
+    ],
+    soon: [],
   },
   {
     slug: "figure-8",
@@ -61,5 +71,7 @@ window.GAMES = [
     tint: "gold",
     featured: false,
     media: "",
+    links: [{ label: "itch.io", href: "https://kaboochy.itch.io/" }],
+    soon: [],
   },
 ];

@@ -510,6 +510,153 @@ html.pt-in::after{
 .footerLinks{ display: flex; gap: 16px; flex-wrap: wrap; }
 .footerLinks a{ color: var(--text); font-weight: 600; }
 
+/* ===== GAME PAGE ===== */
+.gameHero{
+  border-bottom: 3px solid var(--ink);
+  padding: 40px 0 44px;
+  background: var(--panel2);
+}
+.gameHero.tint-green{ background: var(--green); }
+.gameHero.tint-blue{  background: var(--blue); }
+.gameHero.tint-gold{  background: var(--gold); }
+.gameHero.tint-rose{  background: var(--rose); }
+.backLink{
+  display: inline-block;
+  font-size: 13px;
+  font-weight: 700;
+  margin-bottom: 22px;
+}
+.gameHeroTitle{
+  font-family: var(--font-pixel);
+  font-weight: 400;
+  font-size: clamp(26px, 6vw, 46px);
+  line-height: 1.4;
+  margin: 0 0 14px;
+  text-shadow: 4px 4px 0 var(--panel);
+}
+.gameHeroHook{ font-size: 18px; line-height: 1.6; max-width: 720px; margin: 0 0 26px; }
+.factStrip{
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin: 0 0 26px;
+}
+.factStrip div{
+  border: 3px solid var(--ink);
+  background: var(--panel);
+  padding: 10px 14px;
+  box-shadow: var(--shadow-sm);
+}
+.factStrip dt{
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin-bottom: 4px;
+}
+.factStrip dd{ margin: 0; font-weight: 700; font-size: 14px; }
+.btnSoon{
+  background: var(--panel2);
+  color: var(--muted);
+  border-style: dashed;
+  box-shadow: none;
+  cursor: default;
+}
+.btnSoon:hover, .btnSoon:active{ transform: none; box-shadow: none; }
+
+.trailer{ padding: 44px 0 0; }
+.trailer iframe{ width: 100%; aspect-ratio: 16 / 9; border: 3px solid var(--ink); display: block; }
+
+/*what i built: one card per system*/
+.buildGrid{
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 22px;
+}
+.buildCard{
+  border: 3px solid var(--ink);
+  background: var(--panel);
+  box-shadow: var(--shadow);
+  padding: 20px 22px 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.buildCard h3{
+  font-family: var(--font-pixel);
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 1.7;
+  margin: 0;
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+.buildCard h3::before{
+  content: "";
+  width: 10px;
+  height: 10px;
+  flex: none;
+  border: 2px solid var(--ink);
+  background: var(--gold);
+}
+.buildCard:nth-child(4n+2) h3::before{ background: var(--green); }
+.buildCard:nth-child(4n+3) h3::before{ background: var(--rose); }
+.buildCard:nth-child(4n+4) h3::before{ background: var(--blue); }
+.buildCard p{ margin: 0; font-size: 14px; line-height: 1.65; }
+.buildCard ul{ margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.65; }
+.buildCard .gameTags{ margin-top: auto; padding-top: 8px; }
+.buildWide{ grid-column: 1 / -1; }
+.buildWide ul{ columns: 2 280px; column-gap: 36px; }
+
+/*long-form writing*/
+.prose{ max-width: 760px; }
+.prose p{ font-size: 16px; line-height: 1.8; margin: 0 0 18px; }
+.prose h3{ font-size: 15px; margin: 28px 0 10px; }
+
+.proud{
+  border: 3px solid var(--ink);
+  background: var(--ink);
+  color: var(--bg);
+  padding: 30px 32px;
+  box-shadow: 6px 6px 0 var(--gold-dark);
+  max-width: 860px;
+}
+.proud .kicker{
+  font-family: var(--font-pixel);
+  font-size: 11px;
+  color: var(--gold);
+  margin: 0 0 14px;
+}
+.proud p{ font-size: 17px; line-height: 1.75; margin: 0 0 14px; }
+.proud p:last-child{ margin-bottom: 0; }
+
+.credits{
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 18px;
+}
+.credit{
+  border: 3px solid var(--ink);
+  background: var(--panel);
+  padding: 16px 18px;
+  box-shadow: var(--shadow-sm);
+}
+.credit strong{ display: block; font-size: 15px; margin-bottom: 4px; }
+.credit span{ font-size: 13px; color: var(--muted); line-height: 1.5; }
+.credit.me{ background: var(--gold); }
+.credit.me span{ color: var(--text); }
+
+.gallery{
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 18px;
+}
+
+.gameNav{ border-top: 3px solid var(--ink); background: var(--panel2); padding: 28px 0; }
+.gameNavInner{ display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+
 /* ===== 404 ===== */
 .lost{
   min-height: 60vh;
