@@ -32,7 +32,7 @@ window.GAMES = [
     hook: "A 3D action RPG built entirely in-house by a student team, from the story to the models to the motion capture.",
     role: "Creative Director",
     team: "Team of 10–20",
-    engine: "Unreal Engine",
+    engine: "Unreal Engine 5",
     year: "2022 – 2023",
     status: "Competition project",
     tint: "blue",
@@ -54,7 +54,7 @@ window.GAMES = [
     featured: false,
     media: "",
     links: [
-      { label: "Gameplay video", href: "https://www.youtube.com/watch?v=onYZIVCZa5M" },
+      { label: "Trailer", href: "https://www.youtube.com/watch?v=onYZIVCZa5M" },
       { label: "GitHub repo", href: "https://github.com/Kaboochy/SchoolZenog" },
     ],
     soon: [],
@@ -62,7 +62,7 @@ window.GAMES = [
   {
     slug: "figure-8",
     title: "Figure 8",
-    hook: "The final game from a semester of shipping a new GameMaker prototype every week.",
+    hook: "Two climbers, one rope, one frozen wall. Get both of you to the summit before the cold does.",
     role: "Solo Developer",
     team: "Solo",
     engine: "GameMaker",

@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Zenog · Kaboochy</title>
+  <meta name="description" content="Zenog: a 2D action game written from scratch in XNA and C#, with no engine. By Victor de Souza (Kaboochy).">
+  <meta property="og:title" content="Zenog · Kaboochy">
+  <meta property="og:description" content="A 2D action game written from scratch in XNA. No engine, just C#.">
+  <link rel="icon" type="image/png" href="../assets/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+  <script>if (sessionStorage.getItem("pt")) document.documentElement.classList.add("pt-in");</script>
+  <script src="../js/data.js" defer></script>
+  <script src="../js/site.js" defer></script>
+</head>
+<body data-root="../" data-page="games">
+  <header id="siteHeader"></header>
+
+  <main>
+    <section data-game-hero="zenog"></section>
+
+    <section class="trailer">
+      <div class="wrap">
+        <iframe src="https://www.youtube.com/embed/onYZIVCZa5M" title="Zenog gameplay video" loading="lazy"
+                allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap">
+        <div class="sectionHead"><h2 class="sectionTitle">What I Built</h2></div>
+        <p class="sectionLead">
+          Made in spring 2022, my junior year of high school, for a competition. A friend helped with
+          the animation system and enemy code. The rest of the code, all the art and the whole story are mine.
+        </p>
+        <div class="buildGrid buildGrid2">
+          <article class="buildCard">
+            <h3>A Game Without an Engine</h3>
+            <p>
+              No Unity, no Unreal. I wrote the game loop, collision and drawing myself in XNA,
+              with nothing but Visual Studio's debugger to help.
+            </p>
+            <div class="gameTags"><span>XNA</span><span>C#</span><span>From scratch</span></div>
+          </article>
+
+          <article class="buildCard">
+            <h3>Game Flow &amp; Menus</h3>
+            <p>
+              A state machine runs the whole game: home screen, loading, cutscenes, play and the
+              end screen, with a menu and a working volume slider.
+            </p>
+            <div class="gameTags"><span>State machine</span><span>UI</span><span>Audio</span></div>
+          </article>
+
+          <article class="buildCard">
+            <h3>Cutscenes</h3>
+            <p>
+              A cutscene system that types out the story one letter at a time over illustrated
+              scenes, with fades between them and a skip button.
+            </p>
+            <div class="gameTags"><span>Storytelling</span><span>Text effects</span><span>Fades</span></div>
+          </article>
+
+          <article class="buildCard">
+            <h3>Zy &amp; the Score Chase</h3>
+            <p>
+              You play as Zy and fight off waves of enemies, including ranged enemies that shoot back.
+              Your score grows with every kill and every second you survive, and the end screen shows
+              your mission stats.
+            </p>
+            <div class="gameTags"><span>Player controller</span><span>Scoring</span><span>High score</span></div>
+          </article>
+
+          <article class="buildCard buildWide">
+            <h3>All the Art</h3>
+            <p>
+              Every sprite, animation frame and cutscene illustration in the game, drawn by me.
+            </p>
+            <div class="gameTags"><span>Pixel art</span><span>Sprite sheets</span><span>Illustration</span></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section sectionAlt">
+      <div class="wrap">
+        <div class="sectionHead"><h2 class="sectionTitle">Design &amp; Story</h2></div>
+        <div class="prose">
+          <p>
+            Zenog started as a story I couldn't stop thinking about. It's the first world I ever built,
+            and the city of Zenog went on to become the setting of <a href="project-kaos.html">Project Kaos</a>
+            the year after.
+          </p>
+          <p>
+            It's still my passion project. I'm rebuilding Zenog in Unity now, with everything I've
+            learned since.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap">
+        <div class="proud">
+          <p class="kicker">WHAT I'M PROUDEST OF</p>
+          <p>
+            We wrote every line of code ourselves. No game engine, no AI, no shortcuts. Just C#,
+            XNA, and figuring it out.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section sectionAlt">
+      <div class="wrap">
+        <div class="sectionHead"><h2 class="sectionTitle">Screenshots</h2></div>
+        <div class="gallery">
+          <div class="ph"><span>SCREENSHOT<br>COMING SOON</span></div>
+          <div class="ph"><span>SCREENSHOT<br>COMING SOON</span></div>
+          <div class="ph"><span>CUTSCENE ART<br>COMING SOON</span></div>
+        </div>
+      </div>
+    </section>
+
+    <nav data-game-nav="zenog" aria-label="Other games"></nav>
+  </main>
+
+  <footer id="siteFooter"></footer>
+</body>
+</html>

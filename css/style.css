@@ -608,6 +608,8 @@ html.pt-in::after{
 .buildCard ul{ margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.65; }
 .buildCard .gameTags{ margin-top: auto; padding-top: 8px; }
 .buildWide{ grid-column: 1 / -1; }
+.buildGrid2{ grid-template-columns: repeat(2, 1fr); }
+@media (max-width: 760px){ .buildGrid2{ grid-template-columns: 1fr; } }
 .buildWide ul{ columns: 2 280px; column-gap: 36px; }
 
 /*long-form writing*/
